@@ -1,0 +1,2 @@
+# oyunhizlandirici
+Oyununu hızlandırır.
